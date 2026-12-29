@@ -347,10 +347,10 @@
 
         mouse+sym_en {
             bindings = <
-&to 0                  &kp LS(DQT)  &kp LS(DLLR)  &kp SQT   &kp MINUS  &kp LS(PRCNT)                      &kp LS(DQT)       &kp SQT             &trans          &trans        &trans              &trans
-&kp LA(LC(Y))          &kp LS(AT)   &kp LS(DLLR)  &kp SEMI  &kp MINUS  &kp COLON                          &msc MOVE_Y(10)   &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT     &layer_lock 8
-&kp LA(LC(LG(SPACE)))  &kp F1       &kp F2        &kp F3    &kp F4     &kp F5         &trans    &trans    &msc MOVE_Y(-10)  &kp LS(LA(LC(F3)))  &trans          &trans        &kp LS(LA(LC(F4)))  &kp LC(F11)
-                                                            &trans     &trans         &trans    &mkp MB1  &mkp MB2          &trans
+&to 0                  &kp LS(DQT)  &kp LS(DLLR)  &kp SQT   &kp MINUS  &kp LS(PRCNT)                      &kp LS(DQT)         &kp SQT             &trans          &trans        &trans              &trans
+&kp LA(LC(Y))          &kp LS(AT)   &kp LS(DLLR)  &kp SEMI  &kp MINUS  &kp COLON                          &msc MOVE_Y(10)     &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT     &layer_lock 8
+&kp LA(LC(LG(SPACE)))  &kp F1       &kp F2        &kp F3    &kp F4     &kp F5         &trans    &trans    &msc (MOVE_Y(-10))  &kp LS(LA(LC(F3)))  &trans          &trans        &kp LS(LA(LC(F4)))  &kp LC(F11)
+                                                            &trans     &trans         &trans    &mkp MB1  &mkp MB2            &trans
             >;
 
             label = "Mouse+Sym";
@@ -358,10 +358,10 @@
 
         mouse+sym_ru {
             bindings = <
-&to 0                  &kp LS(AT_SIGN)  &en LS(DLLR)  &en SQT   &kp MINUS  &kp LS(PRCNT)                      &kp LS(AT_SIGN)   &en SQT             &trans          &trans        &trans              &trans
-&kp LA(LC(Y))          &en LS(AT)       &en LS(DLLR)  &en SEMI  &kp MINUS  &kp LS(N6)                         &msc MOVE_Y(10)   &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT     &layer_lock 9
-&kp LA(LC(LG(SPACE)))  &kp F1           &kp F2        &kp F3    &kp F4     &kp F5         &trans    &trans    &msc MOVE_Y(-10)  &kp LS(LA(LC(F3)))  &trans          &trans        &kp LS(LA(LC(F4)))  &kp LC(F11)
-                                                                &trans     &trans         &trans    &mkp MB1  &mkp MB2          &trans
+&to 0                  &kp LS(AT_SIGN)  &en LS(DLLR)  &en SQT   &kp MINUS  &kp LS(PRCNT)                      &kp LS(AT_SIGN)     &en SQT             &trans          &trans        &trans              &trans
+&kp LA(LC(Y))          &en LS(AT)       &en LS(DLLR)  &en SEMI  &kp MINUS  &kp LS(N6)                         &msc MOVE_Y(10)     &mmv MOVE_LEFT      &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT     &layer_lock 9
+&kp LA(LC(LG(SPACE)))  &kp F1           &kp F2        &kp F3    &kp F4     &kp F5         &trans    &trans    &msc (MOVE_Y(-10))  &kp LS(LA(LC(F3)))  &trans          &trans        &kp LS(LA(LC(F4)))  &kp LC(F11)
+                                                                &trans     &trans         &trans    &mkp MB1  &mkp MB2            &trans
             >;
 
             label = "Mouse+Smb";
@@ -391,10 +391,10 @@
 
         mentions {
             bindings = <
-&trans  &trans      &trans  &trans  &trans  &trans                        &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &ment_adam  &trans  &trans  &trans  &trans                        &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans      &trans  &trans  &trans  &trans      &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
-                                    &trans  &trans      &trans    &trans  &trans  &trans
+&trans  &trans      &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &ment_adam  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans      &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                                    &trans  &trans  &trans    &trans  &trans  &trans
             >;
 
             label = "Mention";
@@ -402,10 +402,10 @@
 
         win_manage {
             bindings = <
-&trans  &kp F23  &kp F24  &trans  &trans  &trans                    &trans  &kp LG(LEFT)        &kp LG(DOWN)  &kp LG(UP)  &kp LG(RIGHT)       &kp LA(F4)
-&trans  &trans   &trans   &trans  &trans  &trans                    &trans  &kp LS(LG(LEFT))    &kp LG(DOWN)  &kp LG(UP)  &kp LS(LG(RIGHT))   &trans
-&trans  &trans   &trans   &trans  &trans  &trans  &none     &trans  &trans  &kp LS(LA(LC(F3)))  &trans        &trans      &kp LS(LA(LC(F4)))  &trans
-                                  &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &kp F23  &kp F24  &trans  &kp LS(LA(LC(COMMA)))  &trans                    &trans  &kp LG(LEFT)        &kp LG(DOWN)  &kp LG(UP)  &kp LG(RIGHT)       &kp LA(F4)
+&trans  &trans   &trans   &trans  &trans                 &trans                    &trans  &kp LS(LG(LEFT))    &kp LG(DOWN)  &kp LG(UP)  &kp LS(LG(RIGHT))   &trans
+&trans  &trans   &trans   &trans  &trans                 &trans  &none     &trans  &trans  &kp LS(LA(LC(F3)))  &trans        &trans      &kp LS(LA(LC(F4)))  &trans
+                                  &trans                 &trans  &trans    &trans  &trans  &trans
             >;
 
             label = "Win Mng";
